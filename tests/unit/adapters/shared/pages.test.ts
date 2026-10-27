@@ -1,4 +1,4 @@
-import { buildPagesData, type ClassifiedPage } from "#adapters/shared/pages.ts";
+import { buildPagesData, type ClassifiedPage, collectionsWithoutSharedPrefix } from "#adapters/shared/pages.ts";
 import { pagesDataSchema } from "#ir/pages.ts";
 
 describe("buildPagesData", () => {
@@ -56,7 +56,7 @@ describe("buildPagesData", () => {
     expect(result.collections).toEqual([{ key: "works", routePattern: "/works/:slug", itemCount: 3 }]);
   });
 
-  it("derives a single-segment routePattern for a top-level item route", () => {
+  it("keeps a top-level item route as a static page instead of a /:slug collection", () => {
     const input: ClassifiedPage[] = [
       {
         route: "/foo",
@@ -68,7 +68,8 @@ describe("buildPagesData", () => {
 
     const result = buildPagesData(input);
 
-    expect(result.collections).toEqual([{ key: "foo-collection", routePattern: "/:slug", itemCount: 1 }]);
+    expect(result.collections).toEqual([]);
+    expect(result.pages).toEqual([{ route: "/foo", kind: "static", sources: ["crawl"] }]);
   });
 
   it("produces no collection entries for static pages", () => {
@@ -275,5 +276,50 @@ describe("collections need a shared URL prefix", () => {
       "/gutenverse-form/form-booking",
       "/gutenverse-form/form-subscribe",
     ]);
+  });
+
+  it("demotes top-level items that share the root directory", () => {
+    const result = buildPagesData([item("/hello-world"), item("/second-post")]);
+
+    expect(result.collections).toEqual([]);
+    expect(result.pages).toEqual([
+      { route: "/hello-world", kind: "static", sources: ["crawl"] },
+      { route: "/second-post", kind: "static", sources: ["crawl"] },
+    ]);
+  });
+
+  it("demotes items when a static page lives directly in the collection's directory", () => {
+    const result = buildPagesData([
+      item("/services/x", "service"),
+      item("/services/y", "service"),
+      { route: "/services/web", kind: "static", source: "crawl" },
+    ]);
+
+    expect(result.collections).toEqual([]);
+    expect(result.pages.every((page) => page.kind === "static")).toBe(true);
+  });
+
+  it("keeps the collection when a static page sits at the prefix itself or deeper", () => {
+    const result = buildPagesData([
+      item("/services/x", "service"),
+      { route: "/services", kind: "static", source: "crawl" },
+      { route: "/services/x/details", kind: "static", source: "crawl" },
+    ]);
+
+    expect(result.collections).toEqual([{ key: "service", routePattern: "/services/:slug", itemCount: 1 }]);
+  });
+});
+
+describe("collectionsWithoutSharedPrefix", () => {
+  it("lists every demoted collection key once, sorted", () => {
+    const keys = collectionsWithoutSharedPrefix([
+      item("/2025/11/03/first"),
+      item("/2026/02/06/second"),
+      item("/2026/02/06/second"),
+      item("/top-level", "page-like"),
+      item("/gutenverse-form/form-booking", "gutenverse-form"),
+    ]);
+
+    expect(keys).toEqual(["page-like", "post"]);
   });
 });

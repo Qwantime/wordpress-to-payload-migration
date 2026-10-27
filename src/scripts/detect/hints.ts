@@ -19,25 +19,35 @@ const BODY_CLASS_RE = /<body\b[^>]*\sclass=["']([^"']*)["']/i;
 const BODY_THEME_RE = /\bwp-theme-([a-z0-9_-]+)/i;
 const THEME_PATH_RE = /\/wp-content\/themes\/([a-z0-9_-]+)\//gi;
 const REST_ROOT_SUFFIX_RE = /wp-json\/?$/;
+const INDEX_PHP_SUFFIX_RE = /index\.php\/?$/;
+const PLAIN_PERMALINK_PARAM = "rest_route";
 
 function extractAttr(re: RegExp, source: string): string | undefined {
   return re.exec(source)?.[1];
 }
 
-function basePathOf(href: string): string | undefined {
+interface RestRoot {
+  basePath: string;
+  plainPermalinks: boolean;
+}
+
+function restRootOf(href: string): RestRoot | undefined {
   try {
-    const pathname = new URL(decodeHtmlAttribute(href), "https://placeholder.invalid/").pathname;
-    const stripped = pathname.replace(REST_ROOT_SUFFIX_RE, "");
-    return stripped.endsWith("/") ? stripped : `${stripped}/`;
+    const url = new URL(decodeHtmlAttribute(href), "https://placeholder.invalid/");
+    const stripped = url.pathname.replace(REST_ROOT_SUFFIX_RE, "").replace(INDEX_PHP_SUFFIX_RE, "");
+    return {
+      basePath: stripped.endsWith("/") ? stripped : `${stripped}/`,
+      plainPermalinks: url.searchParams.has(PLAIN_PERMALINK_PARAM),
+    };
   } catch {
     return undefined;
   }
 }
 
-function extractBasePath(view: ProbeView): string | undefined {
+function extractRestRoot(view: ProbeView): RestRoot | undefined {
   const tag = API_LINK_TAG_RE.exec(view.head)?.[0];
   const href = (tag && extractAttr(HREF_RE, tag)) ?? extractAttr(API_LINK_HEADER_RE, view.headers["link"] ?? "");
-  return href === undefined ? undefined : basePathOf(href);
+  return href === undefined ? undefined : restRootOf(href);
 }
 
 function mostFrequentThemePath(html: string): string | undefined {
@@ -56,12 +66,13 @@ function extractTheme(view: ProbeView): string | undefined {
 
 export function extractPlatformHints(view: ProbeView): PlatformHints {
   const wordpressVersion = extractAttr(GENERATOR_VERSION_RE, view.fullHtml);
-  const wordpressBasePath = extractBasePath(view);
+  const restRoot = extractRestRoot(view);
   const wordpressTheme = extractTheme(view);
 
   return {
     ...(wordpressVersion !== undefined && { wordpressVersion }),
-    ...(wordpressBasePath !== undefined && { wordpressBasePath }),
+    ...(restRoot !== undefined && { wordpressBasePath: restRoot.basePath }),
+    ...(restRoot?.plainPermalinks === true && { wordpressPlainPermalinks: true }),
     ...(wordpressTheme !== undefined && { wordpressTheme }),
   };
 }

@@ -1,4 +1,4 @@
-import { assertSiteRoot, skipReason } from "#adapters/wordpress/scope.ts";
+import { assertPrettyPermalinks, assertSiteRoot, skipReason } from "#adapters/wordpress/scope.ts";
 
 const ORIGIN = "https://example.com";
 const BASE = "/savara-lite/";
@@ -58,5 +58,36 @@ describe("skipReason", () => {
 
   it("rejects another origin", () => {
     expect(skipReason("https://other.example/savara-lite/x", ORIGIN, BASE)).toBe("out-of-scope");
+  });
+});
+
+describe("skipReason on a root install", () => {
+  it.each([
+    ["/", undefined],
+    ["/sample-page", undefined],
+    ["/2026/02/06/a-post", undefined],
+    ["/page/2", undefined],
+    ["/?p=146", "query"],
+    ["/wp-admin", "wp-internal"],
+    ["/wp-json/wp/v2/posts", "wp-internal"],
+    ["/wp-content/uploads/2026/08/dock.webp", "wp-internal"],
+    ["/feed", "feed"],
+    ["/brochure.pdf", "file"],
+    ["/category/amenities", "archive"],
+    ["/2026/02", "archive"],
+  ])("%s -> %s", (path, reason) => {
+    expect(skipReason(at(path), ORIGIN, "/")).toBe(reason);
+  });
+});
+
+describe("assertPrettyPermalinks", () => {
+  it("accepts a site whose detection found no plain permalinks", () => {
+    expect(() => assertPrettyPermalinks("https://example.com/")).not.toThrow();
+  });
+
+  it("rejects a site on plain permalinks with a clear message", () => {
+    expect(() => assertPrettyPermalinks("https://example.com/", true)).toThrow(
+      "https://example.com/ uses plain permalinks (?p=, ?page_id=); plain permalinks are not supported",
+    );
   });
 });

@@ -80,6 +80,11 @@ describe("wordpressMediaNormalizerFor", () => {
     });
   });
 
+  it("leaves a root upload that is not a multisite upload path alone", () => {
+    const shared = "https://gutenverse.jegstudio.com/wp-content/uploads/2026/03/a.webp";
+    expect(savara.canonicalize(shared).canonicalUrl).toBe(shared);
+  });
+
   it("leaves the root form on another host alone", () => {
     const foreign = "https://cdn.example.com/wp-content/uploads/2026/03/a.webp";
     expect(savara.canonicalize(foreign).canonicalUrl).toBe(foreign);

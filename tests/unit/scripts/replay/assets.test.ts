@@ -73,8 +73,8 @@ async function seed(project: string): Promise<void> {
 }
 
 const SUBSITE = `${ORIGIN}/blog/`;
-const SUBSITE_HERO_URL = `${ORIGIN}/blog/wp-content/uploads/2026/01/hero.png`;
-const ROOT_FORM_HERO_VARIANT_URL = `${ORIGIN}/wp-content/uploads/2026/01/hero-300x200.png`;
+const SUBSITE_HERO_URL = `${ORIGIN}/blog/wp-content/uploads/sites/2/2026/01/hero.png`;
+const ROOT_FORM_HERO_VARIANT_URL = `${ORIGIN}/wp-content/uploads/sites/2/2026/01/hero-300x200.png`;
 const HERO_STORE_PATH = "assets/hero.png";
 const HERO_BODY = "hero-bytes";
 
@@ -175,7 +175,7 @@ describe("createReplayLookup", () => {
     });
   });
 
-  it("folds a root-form upload url onto the asset stored under the manifest's subsite path", async () => {
+  it("folds a root-form multisite upload url onto the asset stored under the manifest's subsite path", async () => {
     const project = await mkdtemp(join(tmpdir(), "replay-lookup-"));
     try {
       await seedSubsite(project);

@@ -27,3 +27,12 @@ it("turns hreflang alternates in another language into path prefixes under the b
 it("returns no prefixes for a single-locale page such as the Savara demo", () => {
   expect(otherLocalePrefixes(head(""), { origin: "https://e.com", basePath: "/", rootLocale: "en-US" })).toEqual([]);
 });
+
+it("turns hreflang alternates into prefixes on a root install, never the root itself", () => {
+  const html = head(
+    '<link rel="alternate" hreflang="en-US" href="https://e.com/" />'
+      + '<link rel="alternate" hreflang="fr-FR" href="https://e.com/fr/" />'
+      + '<link rel="alternate" hreflang="fr" href="https://e.com/" />',
+  );
+  expect(otherLocalePrefixes(html, { origin: "https://e.com", basePath: "/", rootLocale: "en-US" })).toEqual(["/fr/"]);
+});

@@ -20,6 +20,13 @@ export function assertSiteRoot(sourceUrl: string, hint?: string): void {
   );
 }
 
+export function assertPrettyPermalinks(sourceUrl: string, plainPermalinks?: boolean): void {
+  if (plainPermalinks !== true) return;
+  throw new Error(
+    `${sourceUrl} uses plain permalinks (?p=, ?page_id=); plain permalinks are not supported, because every page URL is a query string`,
+  );
+}
+
 export function skipReason(url: string, origin: string, basePath: string): SkipReason | undefined {
   const parsed = new URL(url);
   if (parsed.origin !== origin || !withTrailingSlash(parsed.pathname).startsWith(basePath)) return "out-of-scope";

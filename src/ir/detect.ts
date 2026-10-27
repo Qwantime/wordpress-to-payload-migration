@@ -19,6 +19,7 @@ export const platformScoreSchema = z.strictObject({
 export const platformHintsSchema = z.strictObject({
   wordpressVersion: z.string().optional(),
   wordpressBasePath: z.string().optional(),
+  wordpressPlainPermalinks: z.literal(true).optional(),
   wordpressTheme: z.string().optional(),
 });
 export type PlatformHints = z.infer<typeof platformHintsSchema>;

@@ -423,4 +423,39 @@ describe("crawlWordPress", () => {
       { key: "post", routePattern: "/2026/02/06/:slug", itemCount: 2 },
     ]);
   });
+
+  it("crawls a root install: routes from /, root-level posts recorded as items and kept static by the prefix rule", async () => {
+    const root = (path: string) => `${ORIGIN}/${path}`;
+    const projectPath = await mkdtemp(join(tmpdir(), "wordpress-crawl-test-"));
+    try {
+      const client = createFakeFetchClient({
+        [root("wp-sitemap.xml")]: fetchResponse(root("wp-sitemap.xml"), { status: 404 }),
+        [root("sitemap_index.xml")]: fetchResponse(root("sitemap_index.xml"), { status: 404 }),
+        [root("")]: ok(root(""), page(HOME_CLASS, ["/hello-world/", "/about/", "/feed/", "/savara-lite/x/"])),
+        [root("hello-world")]: ok(root("hello-world"), post(1)),
+        [root("about")]: ok(root("about"), page("page page-id-2")),
+        [root("savara-lite/x")]: ok(root("savara-lite/x"), page("page page-id-3")),
+      });
+      const result = await crawlWordPress({
+        origin: ORIGIN,
+        basePath: "/",
+        sourceUrl: root(""),
+        sitemapUrls: [],
+        store: await openSnapshotStore(projectPath, client),
+        maxPages: 100,
+        logger: silentLogger(),
+      });
+
+      expect(client.calls).not.toContain(root("feed"));
+      expect(result.pages.map(({ route, kind }) => ({ route, kind }))).toEqual([
+        { route: "/", kind: "static" },
+        { route: "/hello-world", kind: "item" },
+        { route: "/about", kind: "static" },
+        { route: "/savara-lite/x", kind: "static" },
+      ]);
+      expect(buildPagesData(result.pages).collections).toEqual([]);
+    } finally {
+      await rm(projectPath, { recursive: true, force: true });
+    }
+  });
 });

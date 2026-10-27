@@ -72,8 +72,42 @@ function buildCollection(key: string, items: PageRecord[]): CollectionRecord {
   };
 }
 
-function hasSharedDirectory(items: PageRecord[]): boolean {
-  return new Set(items.map((page) => directoryOf(page.route))).size === 1;
+interface RoutedPage {
+  route: string;
+  kind: ClassifiedPage["kind"];
+  collectionKey?: string | undefined;
+}
+
+function sharedPrefixOf(items: readonly RoutedPage[]): string | undefined {
+  const directories = new Set(items.map((page) => directoryOf(page.route)));
+  const [directory] = directories;
+
+  return directories.size === 1 && directory !== "" ? directory : undefined;
+}
+
+export function collectionsWithoutSharedPrefix(pages: readonly RoutedPage[]): string[] {
+  const itemsByCollection = new Map<string, RoutedPage[]>();
+  const staticDirectories = new Set<string>();
+  for (const page of pages) {
+    if (page.kind === "item" && page.collectionKey !== undefined) {
+      const group = itemsByCollection.get(page.collectionKey);
+      if (group) {
+        group.push(page);
+      } else {
+        itemsByCollection.set(page.collectionKey, [page]);
+      }
+    } else if (page.kind === "static") {
+      staticDirectories.add(directoryOf(page.route));
+    }
+  }
+
+  return Array.from(itemsByCollection.entries())
+    .filter(([, items]) => {
+      const prefix = sharedPrefixOf(items);
+      return prefix === undefined || staticDirectories.has(prefix);
+    })
+    .map(([key]) => key)
+    .sort((a, b) => a.localeCompare(b));
 }
 
 function asStaticPage(page: PageRecord): PageRecord {
@@ -114,11 +148,7 @@ export function buildPagesData(classified: ClassifiedPage[]): PagesData {
     }
   }
 
-  const demotedKeys = new Set(
-    Array.from(itemsByCollection.entries())
-      .filter(([, items]) => !hasSharedDirectory(items))
-      .map(([key]) => key),
-  );
+  const demotedKeys = new Set(collectionsWithoutSharedPrefix(merged));
 
   const pages = merged.map((page) =>
     page.kind === "item" && page.collectionKey !== undefined && demotedKeys.has(page.collectionKey) ?

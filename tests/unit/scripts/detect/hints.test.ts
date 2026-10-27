@@ -54,7 +54,25 @@ describe("extractPlatformHints", () => {
         '<html><head><link rel="https://api.w.org/" href="https://example.com/blog/?rest_route=/" /></head><body></body></html>',
       ),
     );
-    expect(hints.wordpressBasePath).toBe("/blog/");
+    expect(hints).toEqual({ wordpressBasePath: "/blog/", wordpressPlainPermalinks: true });
+  });
+
+  it("reads a root install's base path as / and flags plain permalinks from an index.php?rest_route= link", () => {
+    const hints = extractPlatformHints(
+      view(
+        '<html><head><link rel="https://api.w.org/" href="https://example.com/index.php?rest_route=/" /></head><body></body></html>',
+      ),
+    );
+    expect(hints).toEqual({ wordpressBasePath: "/", wordpressPlainPermalinks: true });
+  });
+
+  it("drops a trailing index.php from a PATHINFO discovery link without flagging plain permalinks", () => {
+    const hints = extractPlatformHints(
+      view(
+        '<html><head><link rel="https://api.w.org/" href="https://example.com/blog/index.php/wp-json/" /></head><body></body></html>',
+      ),
+    );
+    expect(hints).toEqual({ wordpressBasePath: "/blog/" });
   });
 
   it("decodes an html-escaped discovery link before reading it", () => {

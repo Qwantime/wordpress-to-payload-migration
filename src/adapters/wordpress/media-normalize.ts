@@ -5,6 +5,7 @@ import { basePathOf } from "#lib/url.ts";
 import type { CanonicalAsset } from "#adapters/shared/canonical-asset.ts";
 
 const UPLOADS_SEGMENT = "/wp-content/uploads/";
+const MULTISITE_UPLOADS_RE = /^\/wp-content\/uploads\/sites\/\d+\//;
 const SIZE_SUFFIX_RE = /-\d+x\d+(?=\.[a-z0-9]+$)/i;
 const SCALED_SUFFIX_RE = /-scaled(?=\.[a-z0-9]+$)/i;
 
@@ -21,7 +22,7 @@ function originalSegment(segment: string): string {
 }
 
 function prefixSiteBasePath(url: URL, siteUrl: string): void {
-  if (url.origin !== new URL(siteUrl).origin || !url.pathname.startsWith(UPLOADS_SEGMENT)) return;
+  if (url.origin !== new URL(siteUrl).origin || !MULTISITE_UPLOADS_RE.test(url.pathname)) return;
   url.pathname = `${basePathOf(siteUrl).replace(/\/$/, "")}${url.pathname}`;
 }
 
