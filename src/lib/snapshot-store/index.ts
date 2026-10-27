@@ -189,12 +189,12 @@ export async function openSnapshotStore(projectPath: string, client: FetchClient
   };
 }
 
-export function renderedByRoute(store: SnapshotStore): Map<string, string> {
+export function renderedByRoute(store: SnapshotStore, basePath = "/"): Map<string, string> {
   const map = new Map<string, string>();
 
   for (const entry of store.entries()) {
     if (entry.kind === "page" && entry.paths.rendered !== undefined) {
-      map.set(routeFromUrl(entry.url), entry.paths.rendered);
+      map.set(routeFromUrl(entry.url, basePath), entry.paths.rendered);
     }
   }
 

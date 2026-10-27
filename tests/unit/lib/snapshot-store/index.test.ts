@@ -521,6 +521,20 @@ describe("snapshot store", () => {
       expect(map.has("/site.css")).toBe(false);
       expect(map.size).toBe(1);
     });
+
+    it("maps routes relative to a base path", async () => {
+      const homeUrl = "https://e.com/blog/";
+      const fetchedUrl = "https://e.com/blog";
+      const store = await openSnapshotStore(
+        projectPath,
+        createFakeFetchClient({ [fetchedUrl]: fetchResponse(fetchedUrl) }),
+      );
+
+      await store.fetchInto(homeUrl, "page");
+      await store.attachDerived(homeUrl, { rendered: join("pages", "blog", "index.rendered.html") });
+
+      expect(renderedByRoute(store, "/blog/").get("/")).toBe(join("pages", "blog", "index.rendered.html"));
+    });
   });
 
   describe("index schema version", () => {
