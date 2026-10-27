@@ -94,6 +94,14 @@ silently breaks every link into that collection. If the reference gives no indep
 for an item, derive one from the title yourself (kebab-case, ascii) rather than reusing the title
 field verbatim.
 
+**Link rule (every value you author — block literals, global values such as navigation, collection
+items, and links inside richText):** rewrite a same-site href to its base-relative route. Same-site
+means it starts with the site root, the origin plus base path of the run config's `sourceUrl`
+(`<projectPath>/.migration/run-config.json`): with root `https://host/savara-lite/`,
+`https://host/savara-lite/about/` becomes `/about` and the site root itself becomes `/`. Drop the
+trailing slash; keep a `#fragment` or `?query`. Leave external links, `mailto:`, `tel:` and links
+into `/wp-content/uploads/` exactly as they are.
+
 ## Content (AI, collection-level)
 
 ```

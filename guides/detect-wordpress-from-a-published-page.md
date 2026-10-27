@@ -58,10 +58,12 @@ the theme slug from the `wp-theme-<slug>` body class (or, failing that, the most
 `/wp-content/themes/<slug>/` path), and the base path.
 
 The base path is the pathname of the REST discovery URL with the trailing `wp-json/` removed, read
-from the head link first and the `Link` header second. A `?rest_route=` form already carries the right
-pathname. It matters on a subdirectory or multisite install: a site served from `/savara-lite/` has
-every route relative to that path, not to the origin root. The base path is the site root every route
-is relative to, and the run refuses to continue when the URL it was given is not that root.
+from the head link first and the `Link` header second. A trailing `index.php` is dropped too, so
+`/index.php?rest_route=/` gives `/`. A `?rest_route=` link also means the site uses plain permalinks
+(`?p=123`), which are not supported: the inventory stops with that message. The base path matters
+on a subdirectory or multisite install: a site served from `/savara-lite/` has every route relative
+to that path, not to the origin root. The base path is the site root every route is relative to, and
+the run refuses to continue when the URL it was given is not that root.
 
 ## What can detection not see?
 

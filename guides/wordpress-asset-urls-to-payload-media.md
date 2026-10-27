@@ -26,7 +26,8 @@ when an upload is larger than its big-image threshold, and sizes of it such as
 On a multisite network served under a base path, the same file answers at two paths:
 `/<base>/wp-content/uploads/sites/<id>/…` and the root form `/wp-content/uploads/sites/<id>/…`. On
 the site's own host the root form is rewritten to the base-path form, so one upload has one canonical
-URL and one stable asset id. The upload path below `/wp-content/uploads/`, such as
+URL and one stable asset id. Only multisite paths (`sites/<digits>/`) are folded; any other root
+upload is left as it is. The upload path below `/wp-content/uploads/`, such as
 `sites/173/2026/03/aerial-view-….webp`, is the same in both forms and on any host, and is kept as the
 asset's `platformId`.
 
@@ -35,9 +36,6 @@ asset's `platformId`.
 A WordPress size variant's name contains the original's name, so the original can be rebuilt from
 any variant. A page that uses an image only at a thumbnail size still yields the full-size original.
 Skipping variants would lose that upload entirely. Folding never loses anything.
-
-Webflow differs here: its responsive copies are skipped before anything is fetched, and only the
-original URL is downloaded.
 
 ## What the normalizer does not fold
 

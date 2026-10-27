@@ -88,6 +88,11 @@ Agent(
            - Every field value is a literal source — kind 'literal' carrying the
              value in IR record form: richText is an HTML string, image/file/video
              is an object of assetId and alt, with an assetId from assets.json.
+           - Links: a same-site href (it starts with the origin + base path of
+             the run config's sourceUrl) becomes its base-relative route without
+             a trailing slash (https://host/savara-lite/about/ → /about, the site
+             root → /), keeping any #fragment or ?query. External links, mailto:,
+             tel: and /wp-content/uploads/ links stay exactly as they are.
            - A non-required field may be null instead of a value source — that is
              how you say the section does not have this field. A required field
              must always carry a value.

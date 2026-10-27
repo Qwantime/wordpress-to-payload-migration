@@ -17,7 +17,9 @@ pnpm tsx src/scripts/detect/index.ts --project <projectPath> [--force]
 ```
 
 Show the verdict and the score. The hints carry `wordpressBasePath`, which the
-inventory uses to scope a subdirectory or multisite install.
+inventory uses to scope a subdirectory or multisite install, and
+`wordpressPlainPermalinks: true` when the site uses plain permalinks, which the
+inventory refuses.
 
 **Repeating is safe.** On a project where the step is already `done`, the
 script reads the existing artifact instead of rescoring and prints the same

@@ -29,8 +29,9 @@ Deterministic work, in order:
    base path. Its content child sitemaps seed the crawl and name a post type;
    taxonomy and author sitemaps are skipped.
 4. Crawl from the source URL, following in-scope links. Feeds, `?p=`
-   shortlinks, `wp-admin`, `wp-json` and the default archive bases are never
-   fetched, and pagination and archives are followed but not recorded. Each
+   shortlinks, `wp-admin`, `wp-json` and the archives (category, tag, author,
+   date, search) are never fetched. Pagination pages and any other
+   archive-class pages that are fetched are followed but not recorded. Each
    page is classified from its `<body>` class (`single-<type>` becomes an item
    of `<type>`, everything else static). Pages in another language are dropped
    with a warning.
@@ -38,11 +39,21 @@ Deterministic work, in order:
    page is `/`). A post type becomes a collection only when its items share a
    URL directory prefix, and its `routePattern` is that prefix plus `:slug`
    (Savara `post` is `/2026/02/06/:slug`, `gutenverse-form` is
-   `/gutenverse-form/:slug`). Items with no shared prefix stay static pages.
+   `/gutenverse-form/:slug`). Items with no shared prefix stay static pages:
+   items on several dates, items at top-level URLs (`/%postname%/`), and items
+   whose directory also holds a static page.
 
-After the script runs, compare the classified item types with the collections in
-`pages.json`. If a post type was kept as static pages because its items share no
-directory prefix, tell the user.
+After the script runs, look for this warning on stderr (and in the run log):
+
+```
+[warn] collection <key> has no shared URL prefix; its pages are kept as static pages
+```
+
+For each one, tell the user that post type `<key>` was kept as static pages.
+
+**If inventory stops with "plain permalinks are not supported"**, the site
+serves every page as a query string (`?p=`, `?page_id=`). Stop and tell the
+user; it cannot be migrated until its permalinks are changed.
 
 **If inventory stops with "is not the WordPress site root"**, the run was
 initialised with the wrong URL. Re-run `init-project --prepare --url <the root

@@ -17,9 +17,9 @@ page-id-2 …`. `single-format-*` names a post format, not a type, so it is igno
 
 ## Which pages are not content?
 
-Archives (`archive` without `post-type-archive`), `paged`, `search`, `error404` and `attachment` pages
-are fetched for their links but never recorded. `/page/2/` must still be followed: on the demo, two
-posts are linked only from there.
+Archive (`archive` without `post-type-archive`), `paged`, `search`, `error404` and `attachment` pages
+that do get fetched are followed for their links but never recorded. On the demo `/page/2/` is only a
+`<link rel="next">`, which is not crawled; the posts it lists come from the sitemap.
 
 Some URLs are never fetched at all: feeds and `embed` / `trackback` endpoints, any URL with a query
 string (`?p=` and `?page_id=` shortlinks duplicate pretty permalinks), `wp-admin`, `wp-json`,
@@ -45,9 +45,10 @@ belongs to the network. On the Savara demo the core sitemap 404s, and the Yoast 
 Items are grouped by post type. A collection's route pattern is its items' shared directory plus
 `/:slug`, because the Payload target routes each collection under one prefix. The demo's 12 posts
 all sit under `/2026/02/06/`, so `post` gets `/2026/02/06/:slug`; `gutenverse-form` gets
-`/gutenverse-form/:slug`. When a type's items do not share one directory (posts spread over several
-dates, or items at different depths), there is no shared prefix: those items are migrated as static
-pages at their original URLs, and no collection is created for the type.
+`/gutenverse-form/:slug`. There is no shared prefix when a type's items sit in several directories
+(posts on several dates, items at different depths), at the top level (`/%postname%/`, where a
+`/:slug` collection would shadow every static page), or beside a static page in their directory.
+Those items stay static pages at their original URLs, and the inventory warns naming the type.
 
 ## Where is the site root?
 

@@ -8,7 +8,7 @@ Migrate a published WordPress site into a Payload CMS project.
 
 A standalone Payload 3 + Next 15 project on SQLite, generated from the live site:
 
-- **Collections** for every public WordPress post type — posts and custom post types — with their fields typed and their items seeded
+- **Collections** for every public WordPress post type whose items share a URL prefix — posts and custom post types — with their fields typed and their items seeded
 - **Section blocks** as real React components, registered as Payload blocks and composable in the
   admin
 - **Global header and footer** as Payload globals, rendered by the app shell
@@ -64,8 +64,11 @@ picks up at the first step that is not `done`.
 
 ## Known limits
 
-- Collections without a shared URL prefix (for example posts on several dates) are migrated as static pages.
+- The source URL must be the site root (for a subdirectory install, the subdirectory's root); a deeper URL stops the inventory and names the root to use.
+- Plain permalinks (`?p=123`, `?page_id=2`) are not supported; the inventory stops on such a site.
+- Collections without a shared URL prefix are migrated as static pages: posts at top-level URLs (`/%postname%/`), posts spread over several dates, and items whose directory also holds a static page.
 - Pagination reached only through `<link rel="next">` is not crawled, so a site without a sitemap may miss posts linked only from `/page/N/`.
+- On a subdirectory install, generated page titles and descriptions fall back to slugs: the page-tree meta lookup uses base-relative routes against mirrors stored under absolute paths. The generated Payload project is unchanged by design.
 
 ## Guides
 

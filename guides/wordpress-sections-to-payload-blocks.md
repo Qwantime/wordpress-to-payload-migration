@@ -57,13 +57,13 @@ fields: [
 ];
 ```
 
-Each public post type (`post`, and custom types such as the demo's `gutenverse-form`) becomes its own
-Payload collection when its items share a URL prefix, grouped under `Content` in the admin, with its first text field used as the
-document title and shown alongside `updatedAt` in the list view. A collection is routed under its
-items' shared directory prefix, so the demo's posts are served at `/2026/02/06/[slug]`. Items spread
-across several dates have no shared prefix and stay static pages at their original URLs. Routes are
-relative to the install's base path, which is why the front page is served at `/`. Two field-level
-rules are applied rather than inherited from the inference:
+A public post type (`post`, or a custom type like the demo's `gutenverse-form`) becomes a Payload
+collection when its items share a URL prefix: grouped under `Content`, titled by its first text field
+shown beside `updatedAt` in the list. It is routed under that prefix, so the demo's posts are served
+at `/2026/02/06/[slug]`. Items on several dates, at the top level (`/%postname%/`) or beside a static
+page in their directory have no shared prefix and stay static pages at their original URLs. Routes
+are relative to the install's base path, which is why the front page is served at `/`. Two
+field-level rules are applied rather than inherited from the inference:
 
 - **`slug` is always forced** to `text`, required, unique and indexed, whatever the inference
   produced. It is the field routing depends on, so it cannot be left to chance.
