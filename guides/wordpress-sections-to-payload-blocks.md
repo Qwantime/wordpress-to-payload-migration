@@ -14,7 +14,7 @@ compose every route as an ordered list of those occurrences with their field val
 
 ## Doesn't Gutenberg already give you blocks?
 
-Not in a form you can rely on. `wp-block-*` classes are a hint about *what rendered* a region, not a
+Not in a form you can rely on. `wp-block-*` classes are a hint about _what rendered_ a region, not a
 schema:
 
 - there is no field list, only markup;
@@ -58,7 +58,7 @@ fields: [
 ```
 
 Each public post type (`post`, and custom types such as the demo's `gutenverse-form`) becomes its own
-Payload collection, grouped under `Content` in the admin, with its first text field used as the
+Payload collection when its items share a URL prefix, grouped under `Content` in the admin, with its first text field used as the
 document title and shown alongside `updatedAt` in the list view. A collection is routed under its
 items' shared directory prefix, so the demo's posts are served at `/2026/02/06/[slug]`. Items spread
 across several dates have no shared prefix and stay static pages at their original URLs. Routes are
