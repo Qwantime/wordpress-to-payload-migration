@@ -1,0 +1,27 @@
+{
+  "status": 200,
+  "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/",
+  "redirectChain": [
+    "https://gutenverse.jegstudio.com/savara-lite"
+  ],
+  "headers": {
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "a511a1e21a27c232-VIE",
+    "connection": "keep-alive",
+    "content-encoding": "br",
+    "content-security-policy": "default-src 'self' https: blob: data:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: blob: data:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; frame-src 'self' blob: https:;",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Tue, 27 Oct 2026 12:16:31 GMT",
+    "link": "<https://gutenverse.jegstudio.com/savara-lite/wp-json/>; rel=\"https://api.w.org/\"",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "referrer-policy": "no-referrer-when-downgrade",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2B5rKSPiAVtQwEJrCvcbIotWiUUebxmXCiLHmSCzTXLL%2FftjdiYNh6WzA70uj3AJ%2BWIyYlV6igSDpaJ1XxU18oJLkryI4HKOsUu21Bp5BNqT5YTQpmEtJceMRI%2Fbz5L0wUiNWvbNOjNwgvYI%3D\"}]}",
+    "server": "cloudflare",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block"
+  }
+}

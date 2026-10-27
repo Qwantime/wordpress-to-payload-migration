@@ -1,0 +1,27 @@
+{
+  "status": 404,
+  "finalUrl": "https://gutenverse.jegstudio.com/__migration-probe-404__",
+  "redirectChain": [],
+  "headers": {
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "a511996969f68f2b-VIE",
+    "connection": "keep-alive",
+    "content-encoding": "br",
+    "content-security-policy": "default-src 'self' https: blob: data:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: blob: data:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; frame-src 'self' blob: https:;",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Tue, 27 Oct 2026 12:10:44 GMT",
+    "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+    "link": "<https://gutenverse.jegstudio.com/wp-json/>; rel=\"https://api.w.org/\"",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "referrer-policy": "no-referrer-when-downgrade",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=JTuMbt2YriK8R%2BwVtG%2FmsrqC1Lm37m4XCaitAIQTbMxfwfKVv517MXRyMS%2Fo1bY267vy8T9EKrMZi2IIMJmKDKmLoL4dsXUfDdbLb4V5bmUj3DxaE1xIAoM6iBDjJFNEFdPt5feAJPoljzg%3D\"}]}",
+    "server": "cloudflare",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block"
+  }
+}

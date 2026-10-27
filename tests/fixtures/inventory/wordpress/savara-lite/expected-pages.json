@@ -1,0 +1,188 @@
+{
+  "pages": [
+    {
+      "route": "/",
+      "kind": "static",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/2026/02/06/curated-escapes-crafted-for-elevated-luxury-travel-experiences",
+      "kind": "item",
+      "collectionKey": "post",
+      "slug": "curated-escapes-crafted-for-elevated-luxury-travel-experiences",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/2026/02/06/exclusive-luxury-escapes-designed-for-private-retreats",
+      "kind": "item",
+      "collectionKey": "post",
+      "slug": "exclusive-luxury-escapes-designed-for-private-retreats",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/2026/02/06/how-to-book-luxury-resorts-for-better-travel-experiences",
+      "kind": "item",
+      "collectionKey": "post",
+      "slug": "how-to-book-luxury-resorts-for-better-travel-experiences",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/2026/02/06/how-to-choose-the-ideal-luxury-resort-for-your-vacation",
+      "kind": "item",
+      "collectionKey": "post",
+      "slug": "how-to-choose-the-ideal-luxury-resort-for-your-vacation",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/2026/02/06/oceanfront-luxury-stays-designed-for-privacy-and-comfort",
+      "kind": "item",
+      "collectionKey": "post",
+      "slug": "oceanfront-luxury-stays-designed-for-privacy-and-comfort",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/2026/02/06/planning-the-ultimate-luxury-resort-getaway-with-ease",
+      "kind": "item",
+      "collectionKey": "post",
+      "slug": "planning-the-ultimate-luxury-resort-getaway-with-ease",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/2026/02/06/private-villas-with-premium-amenities-and-exclusive-access",
+      "kind": "item",
+      "collectionKey": "post",
+      "slug": "private-villas-with-premium-amenities-and-exclusive-access",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/2026/02/06/seamless-booking-for-world-class-luxury-resort-stays-2",
+      "kind": "item",
+      "collectionKey": "post",
+      "slug": "seamless-booking-for-world-class-luxury-resort-stays-2",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/2026/02/06/signature-resort-amenities-that-define-modern-luxury-stays",
+      "kind": "item",
+      "collectionKey": "post",
+      "slug": "signature-resort-amenities-that-define-modern-luxury-stays",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/2026/02/06/smart-tips-for-booking-the-perfect-luxury-resort-stay",
+      "kind": "item",
+      "collectionKey": "post",
+      "slug": "smart-tips-for-booking-the-perfect-luxury-resort-stay",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/2026/02/06/tropical-luxury-escapes-designed-for-serene-island-experiences",
+      "kind": "item",
+      "collectionKey": "post",
+      "slug": "tropical-luxury-escapes-designed-for-serene-island-experiences",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/2026/02/06/what-to-expect-from-a-world-class-luxury-resort-experience",
+      "kind": "item",
+      "collectionKey": "post",
+      "slug": "what-to-expect-from-a-world-class-luxury-resort-experience",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/gutenverse-form/form-booking",
+      "kind": "item",
+      "collectionKey": "gutenverse-form",
+      "slug": "form-booking",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/gutenverse-form/form-subscribe",
+      "kind": "item",
+      "collectionKey": "gutenverse-form",
+      "slug": "form-subscribe",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    },
+    {
+      "route": "/sample-page",
+      "kind": "static",
+      "localeId": "en-US",
+      "sources": [
+        "sitemap",
+        "crawl"
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "key": "gutenverse-form",
+      "routePattern": "/gutenverse-form/:slug",
+      "itemCount": 2
+    },
+    {
+      "key": "post",
+      "routePattern": "/2026/02/06/:slug",
+      "itemCount": 12
+    }
+  ]
+}

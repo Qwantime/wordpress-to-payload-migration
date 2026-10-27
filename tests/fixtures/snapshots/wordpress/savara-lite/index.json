@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 2,
+  "entries": {
+    "https://gutenverse.jegstudio.com/robots.txt": {
+      "url": "https://gutenverse.jegstudio.com/robots.txt",
+      "kind": "probe",
+      "paths": {
+        "raw": "probe/robots.txt"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/robots.txt",
+        "redirectChain": [],
+        "contentType": "text/plain",
+        "etag": "W/\"6a94faf9-42\"",
+        "lastModified": "Mon, 31 Aug 2026 03:54:33 GMT"
+      },
+      "sha256": "39b63453cb4c3d8b411cb57294ec5ea71c9039cb343db25942f432a51bfd82fc",
+      "size": 66,
+      "fetchedAt": "2026-10-27T12:16:29.933Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite",
+      "kind": "page",
+      "paths": {
+        "raw": "probe/home.html",
+        "rendered": "probe/index.rendered.html",
+        "styles": "probe/index.styles.json"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/",
+        "redirectChain": [
+          "https://gutenverse.jegstudio.com/savara-lite"
+        ],
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sha256": "e1c66a5b65567e0e0463d0c5448cac1cfc082ee3fac9d063e88572b9c2322b4e",
+      "size": 601538,
+      "fetchedAt": "2026-10-27T12:16:31.884Z"
+    },
+    "https://gutenverse.jegstudio.com/sitemap.xml": {
+      "url": "https://gutenverse.jegstudio.com/sitemap.xml",
+      "kind": "probe",
+      "paths": {
+        "raw": "probe/sitemap.xml"
+      },
+      "http": {
+        "status": 404,
+        "finalUrl": "https://gutenverse.jegstudio.com/sitemap_index.xml",
+        "redirectChain": [
+          "https://gutenverse.jegstudio.com/sitemap.xml"
+        ],
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sha256": "04f67f63b86318cc210b651df990b75238c3088dcbab20dc3b57867fc19bc1ae",
+      "size": 57217,
+      "fetchedAt": "2026-10-27T12:16:33.990Z"
+    },
+    "https://gutenverse.jegstudio.com/__migration-probe-404__": {
+      "url": "https://gutenverse.jegstudio.com/__migration-probe-404__",
+      "kind": "probe",
+      "paths": {
+        "raw": "probe/not-found.html"
+      },
+      "http": {
+        "status": 404,
+        "finalUrl": "https://gutenverse.jegstudio.com/__migration-probe-404__",
+        "redirectChain": [],
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sha256": "04f67f63b86318cc210b651df990b75238c3088dcbab20dc3b57867fc19bc1ae",
+      "size": 57217,
+      "fetchedAt": "2026-10-27T12:16:34.686Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/2026/02/06/exclusive-luxury-escapes-designed-for-private-retreats": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/2026/02/06/exclusive-luxury-escapes-designed-for-private-retreats",
+      "kind": "page",
+      "paths": {
+        "raw": "pages/savara-lite/2026/02/06/exclusive-luxury-escapes-designed-for-private-retreats/index.html",
+        "rendered": "pages/savara-lite/2026/02/06/exclusive-luxury-escapes-designed-for-private-retreats/index.rendered.html",
+        "styles": "pages/savara-lite/2026/02/06/exclusive-luxury-escapes-designed-for-private-retreats/index.styles.json"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/2026/02/06/exclusive-luxury-escapes-designed-for-private-retreats/",
+        "redirectChain": [
+          "https://gutenverse.jegstudio.com/savara-lite/2026/02/06/exclusive-luxury-escapes-designed-for-private-retreats"
+        ],
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sha256": "3b9389153d2a9fe28e0cab74c8e1b01939fa1a6540e4cfab8fe5adecc422cc97",
+      "size": 290127,
+      "fetchedAt": "2026-10-27T12:16:39.550Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/sample-page": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/sample-page",
+      "kind": "page",
+      "paths": {
+        "raw": "pages/savara-lite/sample-page/index.html",
+        "rendered": "pages/savara-lite/sample-page/index.rendered.html",
+        "styles": "pages/savara-lite/sample-page/index.styles.json"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/sample-page/",
+        "redirectChain": [
+          "https://gutenverse.jegstudio.com/savara-lite/sample-page"
+        ],
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sha256": "1bf31217719cc6dc465c01a8ee27cc6702b9a9f9c23c349cd5aea6f00abedb3c",
+      "size": 187850,
+      "fetchedAt": "2026-10-27T12:17:01.203Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/akismet/_inc/akismet-frontend.js?ver=1788148185": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/akismet/_inc/akismet-frontend.js?ver=1788148185",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/akismet-frontend.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/akismet/_inc/akismet-frontend.js?ver=1788148185",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6a94f9d9-311e\"",
+        "lastModified": "Mon, 31 Aug 2026 03:49:45 GMT"
+      },
+      "sha256": "9c5694d541bc0ecce9d203117d0ae57a34fa7a30859fcbd0fa603981e2f3f709",
+      "size": 12574,
+      "fetchedAt": "2026-10-27T12:21:13.653Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse-form/assets/js/frontend/chunk-choices.js": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse-form/assets/js/frontend/chunk-choices.js",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/chunk-choices.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse-form/assets/js/frontend/chunk-choices.js",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6a991de4-13f9d\"",
+        "lastModified": "Thu, 03 Sep 2026 07:12:36 GMT"
+      },
+      "sha256": "5b84fa275567863bd4ccc96d20300423f1878ae2315c23633b2c9603d8334da1",
+      "size": 81821,
+      "fetchedAt": "2026-10-27T12:21:14.463Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse-form/assets/js/frontend/form-builder.js?ver=3.0.6": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse-form/assets/js/frontend/form-builder.js?ver=3.0.6",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/form-builder.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse-form/assets/js/frontend/form-builder.js?ver=3.0.6",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6a991de4-5305\"",
+        "lastModified": "Thu, 03 Sep 2026 07:12:36 GMT"
+      },
+      "sha256": "bdda0743241b49fad2850fd12fda89c544d1801817ef7eecdc256d2addb8a1ba",
+      "size": 21253,
+      "fetchedAt": "2026-10-27T12:21:15.036Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse-form/assets/js/frontend/input-date.js?ver=3.0.6": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse-form/assets/js/frontend/input-date.js?ver=3.0.6",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/input-date.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse-form/assets/js/frontend/input-date.js?ver=3.0.6",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6a991de4-ce5c\"",
+        "lastModified": "Thu, 03 Sep 2026 07:12:36 GMT"
+      },
+      "sha256": "3a017ea1a658c4d3954d8670a5a42b9a083eddb3c8970bf120bbb2c6bf360db5",
+      "size": 52828,
+      "fetchedAt": "2026-10-27T12:21:15.655Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse-form/assets/js/frontend/input-select.js?ver=3.0.6": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse-form/assets/js/frontend/input-select.js?ver=3.0.6",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/input-select.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse-form/assets/js/frontend/input-select.js?ver=3.0.6",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6a991de4-1e22\"",
+        "lastModified": "Thu, 03 Sep 2026 07:12:36 GMT"
+      },
+      "sha256": "532b3bb6bb115125d63bd7e00b483e7bee464495dfe5b7a2d529c92ebbf74ecd",
+      "size": 7714,
+      "fetchedAt": "2026-10-27T12:21:16.172Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/chunk-swiper-modules.js": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/chunk-swiper-modules.js",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/chunk-swiper-modules.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/chunk-swiper-modules.js",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6ab369d6-15f7c\"",
+        "lastModified": "Wed, 23 Sep 2026 05:55:34 GMT"
+      },
+      "sha256": "b6a08fa97aeca4c84a7956dfd1b3784eb85b3ab8e25918dac3d4959b4acd47a9",
+      "size": 89980,
+      "fetchedAt": "2026-10-27T12:21:17.292Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/chunk-swiper.js": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/chunk-swiper.js",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/chunk-swiper.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/chunk-swiper.js",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6ab369d6-10a28\"",
+        "lastModified": "Wed, 23 Sep 2026 05:55:34 GMT"
+      },
+      "sha256": "7090d06d3c97a1a441505452ce95fb0ddde060ef1f8bc41ec4150ac4dd42bd80",
+      "size": 68136,
+      "fetchedAt": "2026-10-27T12:21:18.133Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/nav-menu.js?ver=4.0.7": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/nav-menu.js?ver=4.0.7",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/nav-menu.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/nav-menu.js?ver=4.0.7",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6ab369d6-15a5\"",
+        "lastModified": "Wed, 23 Sep 2026 05:55:34 GMT"
+      },
+      "sha256": "d30fc4ca05ed5a0a02313ac090cb4230d9f48fc64a6e4f726043289a0b1c1ba4",
+      "size": 5541,
+      "fetchedAt": "2026-10-27T12:21:18.650Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/post-comment.js?ver=4.0.7": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/post-comment.js?ver=4.0.7",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/post-comment.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/post-comment.js?ver=4.0.7",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6ab369d6-a2f\"",
+        "lastModified": "Wed, 23 Sep 2026 05:55:34 GMT"
+      },
+      "sha256": "6e48980d946914b7e159e4e31302afdabaad80ddc716a7c28b0187091f57a9d4",
+      "size": 2607,
+      "fetchedAt": "2026-10-27T12:21:19.147Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/postblock.js?ver=4.0.7": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/postblock.js?ver=4.0.7",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/postblock.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/postblock.js?ver=4.0.7",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6ab369d6-3d19\"",
+        "lastModified": "Wed, 23 Sep 2026 05:55:34 GMT"
+      },
+      "sha256": "b655522b9853ca5b96b1205f663198aa34920e1fce2803630cd389fa6e65676d",
+      "size": 15641,
+      "fetchedAt": "2026-10-27T12:21:19.710Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/testimonials.js?ver=4.0.7": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/testimonials.js?ver=4.0.7",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/testimonials.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/assets/js/frontend/testimonials.js?ver=4.0.7",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6ab369d6-16e8\"",
+        "lastModified": "Wed, 23 Sep 2026 05:55:34 GMT"
+      },
+      "sha256": "abacd3eb52d68b391be77ceb44c3562a9bdeaa174cf4817fa5268b26018077f0",
+      "size": 5864,
+      "fetchedAt": "2026-10-27T12:21:20.212Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/lib/framework/assets/fonts/fontawesome/css/all.min.css?ver=3.0.7": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/lib/framework/assets/fonts/fontawesome/css/all.min.css?ver=3.0.7",
+      "kind": "style",
+      "paths": {
+        "raw": "styles/all.min.css"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/lib/framework/assets/fonts/fontawesome/css/all.min.css?ver=3.0.7",
+        "redirectChain": [],
+        "contentType": "text/css",
+        "etag": "W/\"6ab369d6-19112\"",
+        "lastModified": "Wed, 23 Sep 2026 05:55:34 GMT"
+      },
+      "sha256": "0332df6668242c8f8034a9fcc0feb400750e0bdd5d3799adf42507be1c2be7dc",
+      "size": 102674,
+      "fetchedAt": "2026-10-27T12:21:20.889Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/lib/framework/assets/fonts/gtnicon/gtnicon.css?ver=3.0.7": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/lib/framework/assets/fonts/gtnicon/gtnicon.css?ver=3.0.7",
+      "kind": "style",
+      "paths": {
+        "raw": "styles/gtnicon.css"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/lib/framework/assets/fonts/gtnicon/gtnicon.css?ver=3.0.7",
+        "redirectChain": [],
+        "contentType": "text/css",
+        "etag": "W/\"6ab369d6-34af2\"",
+        "lastModified": "Wed, 23 Sep 2026 05:55:34 GMT"
+      },
+      "sha256": "0bebf1e89e55f851eb23b89ce723349d11881ef5cc798d9329b06bc0afcd70e2",
+      "size": 215794,
+      "fetchedAt": "2026-10-27T12:21:21.575Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/lib/framework/assets/js/corefrontend.js?ver=3.0.7": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/lib/framework/assets/js/corefrontend.js?ver=3.0.7",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/corefrontend.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/lib/framework/assets/js/corefrontend.js?ver=3.0.7",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6ab369d6-6c57\"",
+        "lastModified": "Wed, 23 Sep 2026 05:55:34 GMT"
+      },
+      "sha256": "f1fbbde4c2c37294310ccb2f0b77a617ab098436b3d616935f7895c68483c52e",
+      "size": 27735,
+      "fetchedAt": "2026-10-27T12:21:22.126Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/lib/framework/assets/js/frontend/animation-basic.js?ver=3.0.7": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/lib/framework/assets/js/frontend/animation-basic.js?ver=3.0.7",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/animation-basic.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/plugins/gutenverse/lib/framework/assets/js/frontend/animation-basic.js?ver=3.0.7",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6ab369d6-52b8\"",
+        "lastModified": "Wed, 23 Sep 2026 05:55:34 GMT"
+      },
+      "sha256": "b3a8595f2383062941396f146dd126dbfe0fa74d1f25de304a957464b290cbb6",
+      "size": 21176,
+      "fetchedAt": "2026-10-27T12:21:22.702Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite//assets/css/savara-lite-custom-styling.css?ver=1.0.0": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite//assets/css/savara-lite-custom-styling.css?ver=1.0.0",
+      "kind": "style",
+      "paths": {
+        "raw": "styles/savara-lite-custom-styling.css"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite//assets/css/savara-lite-custom-styling.css?ver=1.0.0",
+        "redirectChain": [],
+        "contentType": "text/css",
+        "etag": "W/\"6a94f9d3-267f\"",
+        "lastModified": "Mon, 31 Aug 2026 03:49:39 GMT"
+      },
+      "sha256": "c9bc19eb702bbaa18e6a1a1f308f985ee810577ef2ffe6088f4ff22ec69812fc",
+      "size": 9855,
+      "fetchedAt": "2026-10-27T12:21:23.210Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite//assets/css/savara-lite-preset.css?ver=1.0.0": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite//assets/css/savara-lite-preset.css?ver=1.0.0",
+      "kind": "style",
+      "paths": {
+        "raw": "styles/savara-lite-preset.css"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite//assets/css/savara-lite-preset.css?ver=1.0.0",
+        "redirectChain": [],
+        "contentType": "text/css",
+        "etag": "W/\"6a94f9d3-1f29\"",
+        "lastModified": "Mon, 31 Aug 2026 03:49:39 GMT"
+      },
+      "sha256": "ab992a8b9f1ff91b5195cf9bb20d1764560f1c9ed9569563eba40d9b2c5b465f",
+      "size": 7977,
+      "fetchedAt": "2026-10-27T12:21:23.716Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite//assets/js/savara-lite-animation-script.js?ver=1.0.0": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite//assets/js/savara-lite-animation-script.js?ver=1.0.0",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/savara-lite-animation-script.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite//assets/js/savara-lite-animation-script.js?ver=1.0.0",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6a94f9d3-57e\"",
+        "lastModified": "Mon, 31 Aug 2026 03:49:39 GMT"
+      },
+      "sha256": "6e36bf273f23cfdf57aa0fdda0d59aa627b36b079001e9bd8b7d273ff5af270d",
+      "size": 1406,
+      "fetchedAt": "2026-10-27T12:21:24.215Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite//assets/js/savara-lite-custom-script.js?ver=1.0.0": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite//assets/js/savara-lite-custom-script.js?ver=1.0.0",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/savara-lite-custom-script.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite//assets/js/savara-lite-custom-script.js?ver=1.0.0",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6a94f9d3-5f6\"",
+        "lastModified": "Mon, 31 Aug 2026 03:49:39 GMT"
+      },
+      "sha256": "4f59106916c7d177b2e3e177d1c2961b5198ce4405f375768dfc37d237e8ca33",
+      "size": 1526,
+      "fetchedAt": "2026-10-27T12:21:24.733Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite/style.css?ver=1.0.0": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite/style.css?ver=1.0.0",
+      "kind": "style",
+      "paths": {
+        "raw": "styles/style.css"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-content/themes/savara-lite/style.css?ver=1.0.0",
+        "redirectChain": [],
+        "contentType": "text/css",
+        "etag": "W/\"6a94f9d3-3f6\"",
+        "lastModified": "Mon, 31 Aug 2026 03:49:39 GMT"
+      },
+      "sha256": "121c72ac6b7d627b81890e5e05d713916f03bbbe132929fd647b3d0405ec2fb3",
+      "size": 1014,
+      "fetchedAt": "2026-10-27T12:21:25.282Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-includes/js/comment-reply.min.js?ver=7.1": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-includes/js/comment-reply.min.js?ver=7.1",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/comment-reply.min.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-includes/js/comment-reply.min.js?ver=7.1",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6a94f9b7-b86\"",
+        "lastModified": "Mon, 31 Aug 2026 03:49:11 GMT"
+      },
+      "sha256": "f2cc60607c1d407e194dddc628e9fde74e56b9a60c4ba39d6b17a5e2629c83fb",
+      "size": 2950,
+      "fetchedAt": "2026-10-27T12:21:25.794Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/hooks.min.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6a94f9b7-13f3\"",
+        "lastModified": "Mon, 31 Aug 2026 03:49:11 GMT"
+      },
+      "sha256": "fc774906082b59dedcfc55b8ef127783b6d056578ff4586a8ebbdb81bbe286f1",
+      "size": 5107,
+      "fetchedAt": "2026-10-27T12:21:26.305Z"
+    },
+    "https://gutenverse.jegstudio.com/savara-lite/wp-includes/js/wp-emoji-release.min.js?ver=7.1": {
+      "url": "https://gutenverse.jegstudio.com/savara-lite/wp-includes/js/wp-emoji-release.min.js?ver=7.1",
+      "kind": "script",
+      "paths": {
+        "raw": "scripts/wp-emoji-release.min.js"
+      },
+      "http": {
+        "status": 200,
+        "finalUrl": "https://gutenverse.jegstudio.com/savara-lite/wp-includes/js/wp-emoji-release.min.js?ver=7.1",
+        "redirectChain": [],
+        "contentType": "application/javascript",
+        "etag": "W/\"6a94f9b7-58e0\"",
+        "lastModified": "Mon, 31 Aug 2026 03:49:11 GMT"
+      },
+      "sha256": "063840b4b3f5869e0f0d078bab8bd29cfb3a59ee85e8e3edbbec35a8fe846fd3",
+      "size": 22752,
+      "fetchedAt": "2026-10-27T12:21:26.809Z"
+    }
+  }
+}
