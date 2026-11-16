@@ -80,6 +80,13 @@ picks up at the first step that is not `done`.
 | [Freezing a published site so the migration is verifiable](guides/freeze-a-published-site-for-verifiable-migration.md) | How do you prove a rebuilt page matches the original, when screenshots cannot?                                 |
 | [WordPress sections to Payload blocks](guides/wordpress-sections-to-payload-blocks.md)                                 | WordPress has blocks, but the published page doesn't show them — so where does the Payload model come from?    |
 
+## Demo
+
+|                       |                                                                                                |
+| --------------------- | ---------------------------------------------------------------------------------------------- |
+| Reference (WordPress) | [ashley.bslthemes.com](https://ashley.bslthemes.com/)                                          |
+| Migrated (Payload)    | [wordpress-to-payload-migration-demo](https://wordpress-to-payload-migration-demo.vercel.app/) |
+
 ## 🚀 Need Help with Headless CMS Migration?
 
 This repository is maintained by [FocusReactive](https://focusreactive.com) — a specialized Next.js and Headless CMS migration agency.
