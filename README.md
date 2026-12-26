@@ -68,6 +68,7 @@ picks up at the first step that is not `done`.
 - Plain permalinks (`?p=123`, `?page_id=2`) are not supported; the inventory stops on such a site.
 - Collections without a shared URL prefix are migrated as static pages: posts at top-level URLs (`/%postname%/`), posts spread over several dates, and items whose directory also holds a static page.
 - Pagination reached only through `<link rel="next">` is not crawled, so a site without a sitemap may miss posts linked only from `/page/N/`.
+- The generated Payload project takes the titles of static pages from slugs and leaves their descriptions out. The captured ones are only in `.migration/artifacts/generate/page-tree.json`.
 
 ## Guides
 
