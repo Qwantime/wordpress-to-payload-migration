@@ -3,6 +3,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
 import { loadHtml } from "#lib/html.ts";
+import { readSiteBasePath } from "#lib/site-root.ts";
 import { pageMirrorPathForRoute, SNAPSHOT_DIR } from "#lib/snapshot-store/paths.ts";
 
 import { buildPageTree, type PageNode } from "./page-tree.ts";
@@ -11,7 +12,8 @@ export async function readPageMeta(opts: {
   projectPath: string;
   route: string;
 }): Promise<{ title: string | null; description: string | null }> {
-  const file = join(opts.projectPath, SNAPSHOT_DIR, pageMirrorPathForRoute(opts.route));
+  const basePath = await readSiteBasePath(opts.projectPath);
+  const file = join(opts.projectPath, SNAPSHOT_DIR, pageMirrorPathForRoute(`${basePath}${opts.route}`));
   if (!existsSync(file)) return { title: null, description: null };
 
   const $ = loadHtml(await readFile(file, "utf8"));

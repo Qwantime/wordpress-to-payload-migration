@@ -3,6 +3,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 import { buildPageTreeArtifact, readPageMeta } from "#generate/steps/scaffold/page-meta.ts";
+import { initManifest } from "#lib/manifest/index.ts";
 
 async function projectWithPage(route: string, html: string): Promise<string> {
   const projectPath = await mkdtemp(join(tmpdir(), "page-meta-"));
@@ -35,6 +36,19 @@ describe("readPageMeta", () => {
     const projectPath = await mkdtemp(join(tmpdir(), "page-meta-"));
 
     expect(await readPageMeta({ projectPath, route: "/gone" })).toEqual({ title: null, description: null });
+  });
+
+  it("finds the snapshot of a subdirectory install under its base path", async () => {
+    const projectPath = await projectWithPage(
+      "/blog/about",
+      '<html><head><title>About Acme</title><meta name="description" content="Who we are"></head></html>',
+    );
+    await initManifest(projectPath, { toolVersion: "0", sourceUrl: "https://e.com/blog" });
+
+    expect(await readPageMeta({ projectPath, route: "/about" })).toEqual({
+      title: "About Acme",
+      description: "Who we are",
+    });
   });
 });
 
